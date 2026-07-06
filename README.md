@@ -308,17 +308,6 @@ Great engineering prevents them."
 
 ---
 
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
 # 📅 Contribution Calendar
 
 <div align="center">
