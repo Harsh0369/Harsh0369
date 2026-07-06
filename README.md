@@ -111,29 +111,7 @@ const harsh = {
 
 ---
 
-# 🚀 Engineering Focus
 
-💻 Production Backend Development
-
-⚡ High Performance REST APIs
-
-☁️ AWS Cloud Deployments
-
-🤖 AI & LLM Applications
-
-💬 Real-Time Communication
-
-📦 Event-Driven Architecture
-
-🐳 Dockerized Deployments
-
-🚀 CI/CD Pipelines
-
-📈 Database Optimization
-
-🔐 Secure Authentication Systems
-
----
 
 # 🛠 Tech Arsenal
 
@@ -244,119 +222,18 @@ const harsh = {
 ---
 
 
-# 💼 Professional Highlights
+# 💼 Experience Snapshot
 
-### 🚀 Backend Developer Intern
+```text
+🚀 Backend Developer Intern @ ZuperTech
 
-### ZuperTech
-
-✔ Built **20+ Production REST APIs**
-
-✔ Engineered **multi-namespace Socket.IO architecture**
-
-✔ Designed scalable controller-service-repository architecture
-
-✔ Optimized MongoDB queries by **70%**
-
-✔ Built JWT + RBAC Authentication
-
-✔ Implemented secure QR Attendance System
-
-✔ Integrated AWS SNS + SQS Notification Pipeline
-
-✔ Secure document uploads using S3 Pre-signed URLs
-
-✔ Production deployment using
-
-- EC2
-- Docker
-- Nginx
-- PM2
-- GitHub Actions
-
----
-
-### 🤖 AI Engineer
-
-Built LLM-powered applications featuring
-
-- AI Mock Interviews
-
-- AI Resume Generation
-
-- Intelligent Feedback
-
-- Prompt Engineering
-
-- RAG Pipelines
-
-- AI Analytics
-
----
-
-### ☁ Cloud Engineering
-
-Experienced deploying production services using
-
-⚡ EC2
-
-📦 Docker
-
-🐳 Amazon ECR
-
-📩 SNS
-
-📨 SQS
-
-🧠 Lambda
-
-⏰ EventBridge
-
-🗂 S3
-
-🌐 Nginx
-
-🚀 PM2
-
----
-
-# 🛠 Things I Love Building
-
-🧠 AI Applications
-
-🌍 Full Stack Platforms
-
-📦 Backend Systems
-
-⚡ Real-Time Applications
-
-☁ Cloud Native Services
-
-📊 Dashboards
-
-🤖 LLM Products
-
-📈 High Performance APIs
-
-🔐 Authentication Systems
-
-💬 Chat Applications
-
----
-
-# 🌱 Currently Exploring
-
-🚀 System Design
-
-☁ Kubernetes
-
-⚡ Advanced AWS
-
-🧠 Reinforcement Learning
-
-📡 Edge AI
-
-🏗 Distributed Systems
+• Built 20+ production-grade REST APIs
+• Designed scalable Socket.IO architecture
+• Optimized MongoDB queries by 70%
+• Deployed production backend on AWS (EC2 + Docker + Nginx + PM2)
+• Built event-driven notification pipeline using SNS + SQS
+• Implemented JWT, RBAC & secure document storage with S3
+```
 
 ---
 
@@ -496,83 +373,6 @@ It's what users trust."
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
-
----
-
-# 💬 Open To
-
-<div align="center">
-
-🚀 Backend Development
-
-🤖 AI & LLM Applications
-
-☁ Cloud Engineering
-
-📦 DevOps
-
-🧠 Open Source
-
-🏆 Hackathons
-
-💼 Full-Time Opportunities
-
-</div>
-
----
-
-# ⚙ Daily Stack
-
-<div align="center">
-
-| Backend | Cloud | AI | Database |
-|---------|------|------|-----------|
-| Node.js | AWS | LangChain | MongoDB |
-| Express | Docker | TensorFlow | PostgreSQL |
-| Socket.IO | EC2 | PyTorch | Redis |
-| GraphQL | Lambda | HuggingFace | MySQL |
-
-</div>
-
----
-
-# 🎯 Philosophy
-
-<div align="center">
-
-> **"Code is temporary.**
->
-> **Architecture lasts longer.**
->
-> **Automation scales forever."**
-
-</div>
-
----
-
-# ☕ Fun Facts
-
-```text
-☕ Coffee → Code
-
-🚀 Idea → Architecture
-
-🐳 Docker → Production
-
-🤖 AI → Automation
-
-😴 Sleep → Optional
-```
-
----
-
-# 🧠 Favorite Quote
-
-<div align="center">
-
-> "The best backend is the one users never notice."
-
-</div>
 
 ---
 
