@@ -308,15 +308,7 @@ Great engineering prevents them."
 
 ---
 
-# 📅 Contribution Calendar
 
-<div align="center">
-
-<img src="https://ghchart.rshah.org/Harsh0369" alt="Contribution Calendar"/>
-
-</div>
-
----
 
 # 💻 Development Mindset
 
